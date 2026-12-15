@@ -75,3 +75,4 @@ The plugin installer registers the current version path automatically on Windows
 On1 Portrait AI is a product of ON1, Inc. Windows, Lightroom Classic, and Photoshop are trademarks of their respective owners. Feature availability and version numbering follow ON1's published release schedule.
 
 <!-- m:8f2b99a8e3 -->
+
